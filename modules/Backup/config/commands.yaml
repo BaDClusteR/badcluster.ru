@@ -6,3 +6,7 @@ services:
   BC\Modules\Backup\Command\GdriveAuthCommand:
     tags:
       - name: console.command
+
+  BC\Modules\Backup\Command\BackupReportFailureCommand:
+    tags:
+      - name: console.command
