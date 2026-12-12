@@ -25,11 +25,11 @@
   --color-anti-contrast: #FFF;
   --color-error: #EF4444;
   --font-size-bigger: 22px;
-  --font-size-big: 20px;
-  --font-size-root: 18px;
-  --font-size-base: 16px;
-  --font-size-small: 14px;
-  --font-size-tiny: 12px;
+  --font-size-big: 21px;
+  --font-size-root: 19px;
+  --font-size-base: 17px;
+  --font-size-small: 15px;
+  --font-size-tiny: 13px;
   --header-bg: var(--color-surface);
   --mantine-font-family: 'IBM Plex Sans', 'Helvetica Neue', 'Arial Nova', 'Nimbus Sans', arial, sans-serif;
   --mantine-font-family-headings: var(--mantine-font-family);

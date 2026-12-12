@@ -13,7 +13,7 @@
     row-gap: calc(.25 * var(--rhythmic-unit));
 
     :global(> .ce-block .ce-paragraph) {
-      font-size: var(--font-size-big);
+      font-size: calc(1.11 * var(--font-size-root));
       text-indent: 1.5em;
     }
 

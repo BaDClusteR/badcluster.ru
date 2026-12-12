@@ -305,9 +305,9 @@
 
 .comment__field-error {
   font-size: var(--font-size-smaller);
-  line-height: var(--rhythmic-unit);
+  line-height: 1.47;
   color: var(--color-error);
-  min-height: var(--rhythmic-unit);
+  min-height: calc(1.47 * var(--font-size-smaller));
   display: block;
   transition: var(--transition) opacity;
 

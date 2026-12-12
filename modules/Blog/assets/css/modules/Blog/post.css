@@ -4,10 +4,6 @@
   align-items: center;
   column-gap: var(--rhythmic-unit);
   row-gap: calc(.5 * var(--rhythmic-unit));
-
-  .post__tags {
-    margin-top: 0;
-  }
 }
 
 .post__title {
@@ -16,7 +12,7 @@
 
 .post__subtitle {
   flex: 0 0 100%;
-  font-weight: 440;
+  font-weight: 460;
   line-height: 1.4;
   font-size: var(--font-size-bigger);
   text-wrap: auto;
@@ -41,7 +37,7 @@
   display: block;
   font-family: var(--font-family-mono), monospace;
   color: var(--color-text-secondary);
-  font-size: var(--font-size-small);
+  font-size: var(--font-size-smaller);
   white-space: nowrap;
 }
 

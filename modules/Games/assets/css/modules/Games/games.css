@@ -135,7 +135,7 @@
   display: grid;
   grid-template-columns: subgrid;
   gap: var(--rhythmic-unit);
-  padding: calc(2 * var(--rhythmic-unit)) 0;
+  padding: calc(1.5 * var(--rhythmic-unit)) 0;
   border-top: var(--border);
   align-items: start;
   grid-column: 1 / -1;
@@ -261,6 +261,7 @@
   color: var(--color-text-secondary);
   grid-column: 1 / -1;
   transition: var(--transition-mode) color;
+  font-weight: 470;
 }
 
 .game__material-icon {

@@ -27,7 +27,6 @@
 
 .posts__tags-caption {
   line-height: calc(2 * var(--rhythmic-unit));
-  font-weight: 440;
 }
 
 h1 + .posts {
@@ -42,8 +41,10 @@ h1 + .posts {
   text-wrap-style: pretty;
   margin: 0;
   color: var(--color-text-secondary);
-  line-height: 1.33;
+  line-height: 1.45;
   transition: var(--transition-mode) color;
+  font-size: var(--font-size-medium);
+  font-variation-settings: 'wdth' 95;
 }
 
 .post__link {
@@ -168,6 +169,17 @@ h1 + .posts {
   &:focus,
   &:active {
     text-decoration: none;
+  }
+
+  &.post__tag-link--current {
+    &,
+    &:visited,
+    &:hover,
+    &:focus-visible,
+    &:active {
+      background: color-mix(in sRGB, currentColor, transparent 90%);
+      color: var(--color-link);
+    }
   }
 }
 

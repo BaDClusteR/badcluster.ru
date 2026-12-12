@@ -3,6 +3,7 @@
   color: var(--color-text-secondary);
   transition: var(--transition-mode) color;
   flex: 0 0 auto;
+  font-weight: 440;
 
   strong {
     font-size: 1rem;

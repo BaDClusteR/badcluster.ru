@@ -4,13 +4,25 @@
 $updateIcon = $this->getSvgContent('images/icons/update.svg');
 $pages = $this->getPages();
 $currPage = $this->getPage();
+$currTagSlug = $this->getCurrentTagSlug();
 ?>
 <div class="posts__tags">
-    <span class="posts__tags-caption">Тэги: </span>
     <ul class="list--block tags post__tags posts__tags-list">
+        <li class="tag post__tag">
+            <?php if ($currTagSlug) : ?>
+                <a href="/blog" class="post__tag-link">Все посты</a>
+            <?php else : ?>
+                <span class="post__tag-link post__tag-link--current">Все посты</span>
+            <?php endif; ?>
+        </li>
+
         <?php foreach ($this->getAllTags() as $tag): ?>
             <li class="tag post__tag">
-                <a href="<?=$tag->getUrl()?>" class="post__tag-link"><?=$tag->getTitle()?></a>
+                <?php if ($tag->getSlug() === $currTagSlug) : ?>
+                    <span class="post__tag-link post__tag-link--current"><?=$tag->getTitle()?></span>
+                <?php else : ?>
+                    <a href="<?=$tag->getUrl()?>" class="post__tag-link"><?=$tag->getTitle()?></a>
+                <?php endif; ?>
             </li>
         <?php endforeach; ?>
     </ul>

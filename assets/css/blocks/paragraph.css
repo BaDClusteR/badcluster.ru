@@ -6,7 +6,7 @@
  */
 .lead {
   font-size: 1.1rem;
-  font-weight: 400;
+  font-weight: 440;
   color: var(--color-text-secondary);
   transition: var(--transition-mode) color;
 }

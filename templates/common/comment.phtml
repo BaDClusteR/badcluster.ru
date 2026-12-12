@@ -15,12 +15,12 @@ $isPending = !$comment->isDeclined && !$comment->isApproved;
             <span class="comment__author comment__author--anonymous">[ДАННЫЕ УДАЛЕНЫ]</span>
         <?php endif; ?>
         <time
-            class="comment__date"
+            class="comment__date tooltip-container"
             datetime="<?=$this->getCommentDateIso()?>"
-            title="<?=$this->getCommentDateHumanReadable()?>"
         >
             <?=$this->getCommentDateRelative()?>
         </time>
+        <span class="tooltip tooltip--bottom"><?=$this->escape($this->getCommentDateHumanReadable())?></span>
         <?php if ($comment->part) : ?>
             <span class="comment__part">[<?=$this->escape($comment->part)?>]</span>
         <?php endif; ?>

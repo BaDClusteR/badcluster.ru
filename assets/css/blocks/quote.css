@@ -30,7 +30,7 @@
 }
 
 .block__quote--switchable {
-  padding-block: calc(2 * var(--rhythmic-unit));
+  padding-block: calc(2.5 * var(--rhythmic-unit));
   padding-inline-end: calc(2 * var(--rhythmic-unit));
 }
 

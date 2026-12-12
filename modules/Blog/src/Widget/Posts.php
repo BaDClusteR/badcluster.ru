@@ -27,7 +27,7 @@ class Posts extends AWidget {
      */
     protected function getPosts(): iterable {
         $posts = $this->getPostsProvider()->getPosts(
-            $this->getTag(),
+            $this->getCurrentTagSlug(),
             $this->getPage(),
             !$this->getAuth()->isAuthenticated()
         );
@@ -73,7 +73,7 @@ class Posts extends AWidget {
         return max(1, MixedValue::toInt($this->context['pageNum'] ?? 1));
     }
 
-    private function getTag(): string {
+    protected function getCurrentTagSlug(): string {
         return MixedValue::toString($this->context['tag'] ?? '');
     }
 
@@ -86,7 +86,7 @@ class Posts extends AWidget {
     }
 
     protected function getFirstPageUrl(): string {
-        $tag = $this->getTag();
+        $tag = $this->getCurrentTagSlug();
         $postfix = $tag
             ? "/tag/$tag"
             : '';

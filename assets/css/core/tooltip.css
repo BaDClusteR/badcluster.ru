@@ -38,7 +38,7 @@
   visibility: visible;
 }
 
-div:has(> .tooltip-container) {
+:has(> .tooltip-container) {
   anchor-scope: --tooltip;
 }
 

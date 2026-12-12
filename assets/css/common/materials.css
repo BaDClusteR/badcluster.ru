@@ -56,8 +56,9 @@
 .material__description {
   grid-column: 1 / -1;
   color: var(--color-text-secondary);
-  font-weight: 430;
+  font-weight: 460;
   transition: var(--transition-mode) color;
+  font-size: var(--font-size-medium);
 }
 
 .material__update {
