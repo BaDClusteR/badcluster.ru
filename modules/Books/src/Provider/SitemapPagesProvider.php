@@ -27,8 +27,8 @@ class SitemapPagesProvider implements ISitemapPagesProvider {
                 }
             }
         } catch (Exception) {
-        } finally {
-            return $result;
         }
+
+        return $result;
     }
 }

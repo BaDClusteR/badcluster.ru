@@ -43,8 +43,8 @@ readonly class SitemapPagesProvider implements ISitemapPagesProvider {
                 $result[] = new SitemapEntryDTO($note->getUrl());
             }
         } catch (Exception) {
-        } finally {
-            return $result;
         }
+
+        return $result;
     }
 }
