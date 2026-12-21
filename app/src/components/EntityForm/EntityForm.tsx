@@ -485,7 +485,6 @@ export function EntityForm<T extends Record<string, any>, C = unknown>(
             withAsterisk={field.required}
             classNames={{
               day: dtClasses.day,
-              // @ts-expect-error presetButton does exist in classNames, but TS for some reason doesn't see it
               presetButton: dtClasses.presetButton
             }}
             label={field.label}

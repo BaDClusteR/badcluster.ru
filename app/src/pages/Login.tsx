@@ -53,9 +53,9 @@ export function LoginPage() {
         <Stack gap="lg">
           <div className={classes.logo}>
             <svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" fill="none">
-              <rect x="4" y="4" width="24" height="24" rx="8" fill-opacity="0.2" fill="var(--color-text)"></rect>
-              <rect x="36" y="4" width="24" height="24" rx="8" fill-opacity="0.2" fill="var(--color-text)"></rect>
-              <rect x="4" y="36" width="24" height="24" rx="8" fill-opacity="0.2" fill="var(--color-text)"></rect>
+              <rect x="4" y="4" width="24" height="24" rx="8" fillOpacity="0.2" fill="var(--color-text)"></rect>
+              <rect x="36" y="4" width="24" height="24" rx="8" fillOpacity="0.2" fill="var(--color-text)"></rect>
+              <rect x="4" y="36" width="24" height="24" rx="8" fillOpacity="0.2" fill="var(--color-text)"></rect>
               <rect x="36" y="36" width="24" height="24" rx="8" fill="#22c55e"></rect>
             </svg>
           </div>

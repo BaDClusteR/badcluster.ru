@@ -16,12 +16,9 @@ a.actionEdit {
 
 button.actionDelete {
   &,
-  &:visited {
-    &,
-    &:hover,
-    &:focus {
-      color: var(--color-error);
-    }
+  &:hover,
+  &:focus {
+    color: var(--color-error);
   }
 
   --ai-color: var(--color-error) !important;

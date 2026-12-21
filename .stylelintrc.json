@@ -17,10 +17,21 @@
         ]
       }
     ],
+    "property-no-unknown": [
+      true,
+      {
+        "ignoreProperties": [
+          "composes"
+        ]
+      }
+    ],
     "value-keyword-case": [
       "lower",
       {
-        "camelCaseSvgKeywords": true
+        "camelCaseSvgKeywords": true,
+        "ignoreProperties": [
+          "composes"
+        ]
       }
     ],
     "selector-pseudo-class-no-unknown": [
