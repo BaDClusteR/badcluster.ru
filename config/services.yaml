@@ -134,6 +134,9 @@ services:
   BC\Provider\IMenuItemsProvider:
     class: BC\Provider\MenuItemsProvider
 
+  BC\Provider\ITaglineProvider:
+    class: BC\Provider\TaglineProvider
+
   BC\Provider\IPulseItemsProvider:
     class: BC\Provider\PulseItemsProvider
 
